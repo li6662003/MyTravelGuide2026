@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黄山-景德镇-三清山自驾旅行攻略</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 高德地图 API -->
+    <script type="text/javascript"
+        src="https://webapi.amap.com/maps?v=2.0&key=d84aa92f93adc1dcd4cd543a382e94b6"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#64748b',
+                        accent: '#f97316',
+                        light: '#f8fafc',
+                        dark: '#1e293b'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 font-sans">
+    <!-- 顶部导航 -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-primary">
+                <i class="fa fa-map-marker mr-2"></i>黄山-景德镇-三清山自驾旅行攻略
+            </h1>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#overview" class="text-gray-700 hover:text-primary transition-colors">行程概览</a></li>
+                    <li><a href="#itinerary" class="text-gray-700 hover:text-primary transition-colors">每日行程</a></li>
+                    <li><a href="#hiking" class="text-gray-700 hover:text-primary transition-colors">徒步计划</a></li>
+                    <li><a href="#map" class="text-gray-700 hover:text-primary transition-colors">旅游地图</a></li>
+                    <li><a href="#info" class="text-gray-700 hover:text-primary transition-colors">实用信息</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-4 text-shadow">黄山-景德镇-三清山自驾之旅</h2>
+            <p class="text-xl mb-8">5-7天探索安徽与江西的自然与文化精华</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="bg-white bg-opacity-20 backdrop-blur-sm px-6 py-3 rounded-lg">
+                    <i class="fa fa-calendar mr-2"></i>建议出行时间: 春秋两季
+                </div>
+                <div class="bg-white bg-opacity-20 backdrop-blur-sm px-6 py-3 rounded-lg">
+                    <i class="fa fa-car mr-2"></i>总里程: 约800公里
+                </div>
+                <div class="bg-white bg-opacity-20 backdrop-blur-sm px-6 py-3 rounded-lg">
+                    <i class="fa fa-clock-o mr-2"></i>最佳天数: 6天
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 行程概览 -->
+    <section id="overview" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">
+                <i class="fa fa-compass mr-2"></i>行程概览
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 黄山卡片 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 bg-cover bg-center"
+                        style="background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Huangshan%20Mountain%20scenic%20view%20with%20sunrise%20and%20sea%20of%20clouds%2C%20beautiful%20peaks%2C%20Chinese%20landscape&image_size=landscape_16_9')">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">黄山</h3>
+                        <p class="text-gray-600 mb-4">世界文化与自然双重遗产，以奇松、怪石、云海、温泉、冬雪"五绝"著称。</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <i class="fa fa-map-marker mr-2"></i>
+                            <span>安徽省黄山市</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 景德镇卡片 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 bg-cover bg-center"
+                        style="background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Jingdezhen%20ancient%20ceramic%20kiln%20and%20traditional%20pottery%20making%2C%20Chinese%20ceramic%20culture%2C%20heritage%20site&image_size=landscape_16_9')">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">景德镇</h3>
+                        <p class="text-gray-600 mb-4">千年瓷都，中国陶瓷文化的发源地，拥有丰富的陶瓷历史和艺术遗产。</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <i class="fa fa-map-marker mr-2"></i>
+                            <span>江西省景德镇市</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 三清山卡片 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 bg-cover bg-center"
+                        style="background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Sanqing%20Mountain%20scenic%20view%20with%20unique%20rock%20formations%20and%20peaks%2C%20similar%20to%20Huangshan%2C%20Chinese%20natural%20landscape&image_size=landscape_16_9')">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">三清山</h3>
+                        <p class="text-gray-600 mb-4">世界自然遗产，以奇特的花岗岩峰林地貌和丰富的生态系统闻名。</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <i class="fa fa-map-marker mr-2"></i>
+                            <span>江西省上饶市</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 每日行程 -->
+    <section id="itinerary" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">
+                <i class="fa fa-calendar-check-o mr-2"></i>每日行程
+            </h2>
+
+            <!-- Day 0: 无锡 → 黄山 -->
+            <div class="mb-12">
+                <div class="flex items-center mb-4">
+                    <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                        <span class="font-bold">0</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">无锡 → 黄山</h3>
+                </div>
+                <div class="ml-16 bg-white rounded-xl shadow-md p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-clock-o mr-2"></i>时间安排
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">上午:</span> 无锡出发，沿沪宁高速、沪渝高速前往黄山</li>
+                                <li><span class="font-medium">中午:</span> 途中休息，享用午餐</li>
+                                <li><span class="font-medium">下午:</span> 抵达黄山风景区北门，入住酒店</li>
+                                <li><span class="font-medium">晚上:</span> 休息调整，准备次日登山</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-map-pin mr-2"></i>路线信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">总里程:</span> 约410公里</li>
+                                <li><span class="font-medium">车程:</span> 约5小时</li>
+                                <li><span class="font-medium">主要高速:</span> 沪宁高速 → 沪渝高速 → 京台高速</li>
+                                <li><span class="font-medium">黄山北门:</span> 景区入口，有太平索道</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-info-circle mr-2"></i>注意事项
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>建议早上出发，避开高峰期</li>
+                                <li>途中注意休息，避免疲劳驾驶</li>
+                                <li>北门进入可避开南门索道关闭的情况</li>
+                                <li>晚上好好休息，为次日登山保存体力</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 1: 黄山周边游览 -->
+            <div class="mb-12">
+                <div class="flex items-center mb-4">
+                    <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                        <span class="font-bold">1</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">黄山周边游览</h3>
+                </div>
+                <div class="ml-16 bg-white rounded-xl shadow-md p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-clock-o mr-2"></i>时间安排
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">上午:</span> 游览宏村或西递古村落</li>
+                                <li><span class="font-medium">下午:</span> 自由活动，可选择其他周边景点</li>
+                                <li><span class="font-medium">晚上:</span> 休息调整，准备次日登山</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-map-pin mr-2"></i>景点信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">宏村:</span> 世界文化遗产，徽派建筑代表</li>
+                                <li><span class="font-medium">西递:</span> 世界文化遗产，桃花源里人家</li>
+                                <li><span class="font-medium">其他选项:</span> 塔川、木坑竹海等</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-info-circle mr-2"></i>注意事项
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>古村落建议游览时间: 2-3小时</li>
+                                <li>可根据兴趣选择适合的景点</li>
+                                <li>晚上好好休息，为次日登山保存体力</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 2 -->
+            <div class="mb-12">
+                <div class="flex items-center mb-4">
+                    <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                        <span class="font-bold">2</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">黄山全天游览</h3>
+                </div>
+                <div class="ml-16 bg-white rounded-xl shadow-md p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-clock-o mr-2"></i>时间安排
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">上午:</span> 北门进入，松谷庵 → 太平索道上山（单程65元，运营时间7:00-17:00） → 丹霞站 →
+                                    西海大峡谷（核心景点） → 排云亭</li>
+                                <li><span class="font-medium">下午:</span> 排云亭 → 北海景区（梦笔生花、猴子观海） → 光明顶（观日出云海最佳地点） → 丹霞站
+                                </li>
+                                <li><span class="font-medium">晚上:</span> 乘坐太平索道下山（单程65元）返回北门酒店</li>
+                            </ul>
+                            <h4 class="text-lg font-semibold mb-2 text-primary mt-4">
+                                <i class="fa fa-ticket mr-2"></i>门票信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">黄山门票:</span> 平旺季190元/人，冬游150元/人</li>
+                                <li><span class="font-medium">索道:</span> 太平索道单程65元，玉屏索道单程75元</li>
+                            </ul>
+                            <h4 class="text-lg font-semibold mb-2 text-primary mt-4">
+                                <i class="fa fa-lightbulb-o mr-2"></i>性价比建议
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>选择经典路线，确保游览核心景点</li>
+                                <li>合理安排时间，避免重复路线</li>
+                                <li>可根据体力情况选择索道上下山，节省体力</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-map-pin mr-2"></i>景点信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">西海大峡谷:</span> 黄山最壮观的峡谷景观</li>
+                                <li><span class="font-medium">北海景区:</span> 梦笔生花、猴子观海等奇石</li>
+                                <li><span class="font-medium">光明顶:</span> 黄山第二高峰，观日出云海最佳地点</li>
+                                <li><span class="font-medium">丹霞站:</span> 太平索道上站，通往西海大峡谷和光明顶</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-info-circle mr-2"></i>注意事项
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>山上天气多变，建议携带雨具和保暖衣物</li>
+                                <li>建议携带足够的水和干粮</li>
+                                <li>西海大峡谷部分路段较陡峭，需小心行走</li>
+                                <li>可根据体力情况选择乘坐缆车</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 3 -->
+            <div class="mb-12">
+                <div class="flex items-center mb-4">
+                    <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                        <span class="font-bold">3</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">黄山 → 景德镇</h3>
+                </div>
+                <div class="ml-16 bg-white rounded-xl shadow-md p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-clock-o mr-2"></i>时间安排
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">上午:</span> 黄山出发，沿杭瑞高速前往景德镇</li>
+                                <li><span class="font-medium">中午:</span> 途中可游览徽州古城（歙县）</li>
+                                <li><span class="font-medium">下午:</span> 抵达景德镇，入住酒店</li>
+                                <li><span class="font-medium">晚上:</span> 游览陶溪川文创街区</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-map-pin mr-2"></i>景点信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">徽州古城:</span> 中国四大古城之一，徽文化发源地</li>
+                                <li><span class="font-medium">陶溪川文创街区:</span> 旧瓷厂改造，陶瓷文化夜市</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-info-circle mr-2"></i>注意事项
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>全程约200公里，车程约3小时</li>
+                                <li>陶溪川夜市周五/六最热闹</li>
+                                <li>注意行车安全，沿途天气多变</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 4 -->
+            <div class="mb-12">
+                <div class="flex items-center mb-4">
+                    <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                        <span class="font-bold">4</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">景德镇全天游览</h3>
+                </div>
+                <div class="ml-16 bg-white rounded-xl shadow-md p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-clock-o mr-2"></i>时间安排
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">上午:</span> 游览中国陶瓷博物馆（免费）</li>
+                                <li><span class="font-medium">中午:</span> 品尝景德镇特色美食</li>
+                                <li><span class="font-medium">下午:</span> 参观古窑民俗博览区（门票约95元）</li>
+                                <li><span class="font-medium">晚上:</span> 自由活动，可再次前往陶溪川文创街区（免费）</li>
+                            </ul>
+                            <h4 class="text-lg font-semibold mb-2 text-primary mt-4">
+                                <i class="fa fa-ticket mr-2"></i>门票信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">中国陶瓷博物馆:</span> 免费</li>
+                                <li><span class="font-medium">陶溪川文创街区:</span> 免费，拉坯体验约88元起</li>
+                                <li><span class="font-medium">古窑民俗博览区:</span> 约95元/人</li>
+                                <li><span class="font-medium">御窑博物馆:</span> 约30元/人</li>
+                            </ul>
+                            <h4 class="text-lg font-semibold mb-2 text-primary mt-4">
+                                <i class="fa fa-lightbulb-o mr-2"></i>性价比建议
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>优先游览免费景点，如中国陶瓷博物馆和陶溪川</li>
+                                <li>古窑民俗博览区建议参观，可了解传统制瓷工艺</li>
+                                <li>陶溪川夜市周五/六最热闹，可淘到特色陶瓷纪念品</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-map-pin mr-2"></i>景点信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">中国陶瓷博物馆:</span> 了解陶瓷历史和文化</li>
+                                <li><span class="font-medium">古窑民俗博览区:</span> 体验传统制瓷工艺</li>
+                                <li><span class="font-medium">御窑博物馆:</span> 展示官窑瓷器精品</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-info-circle mr-2"></i>注意事项
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>景德镇四季分明，春秋两季适宜旅游</li>
+                                <li>陶瓷博物馆周一闭馆，建议提前查询</li>
+                                <li>可购买一些陶瓷纪念品，记得砍价</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 5 -->
+            <div class="mb-12">
+                <div class="flex items-center mb-4">
+                    <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                        <span class="font-bold">5</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">景德镇 → 望仙谷 → 三清山</h3>
+                </div>
+                <div class="ml-16 bg-white rounded-xl shadow-md p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-clock-o mr-2"></i>时间安排
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">上午:</span> 景德镇出发，沿德上高速前往望仙谷</li>
+                                <li><span class="font-medium">中午:</span> 游览望仙谷景区（仙侠主题景区，日游峡谷，夜宿仙居）</li>
+                                <li><span class="font-medium">下午:</span> 望仙谷出发，前往三清山南部外双溪服务区，入住酒店</li>
+                                <li><span class="font-medium">晚上:</span> 休息调整，准备次日登山</li>
+                            </ul>
+                            <h4 class="text-lg font-semibold mb-2 text-primary mt-4">
+                                <i class="fa fa-ticket mr-2"></i>门票信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">望仙谷门票:</span> 成人票120元/人，儿童、老人等有优惠</li>
+                                <li><span class="font-medium">停车场:</span> 收费40元/天</li>
+                            </ul>
+                            <h4 class="text-lg font-semibold mb-2 text-primary mt-4">
+                                <i class="fa fa-lightbulb-o mr-2"></i>性价比建议
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>建议游览时间: 3-4小时</li>
+                                <li>可选择在景区内住宿，体验悬崖民宿（淡季800+元/晚）</li>
+                                <li>关注官方公众号了解优惠活动或套票</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-map-pin mr-2"></i>景点信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">望仙谷:</span> 仙侠主题景区，以"日游峡谷，夜宿仙居"为特色</li>
+                                <li><span class="font-medium">三清山南部外双溪服务区:</span> 景区入口，有索道</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-info-circle mr-2"></i>注意事项
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>景德镇 → 望仙谷: 约150公里，车程约2.5小时</li>
+                                <li>望仙谷 → 三清山: 约80公里，车程约1.5小时</li>
+                                <li>注意行车安全，沿途天气多变</li>
+                                <li>望仙谷景区内有停车场，收费40元/天</li>
+                                <li>提前预订酒店，尤其是旅游旺季</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 6 -->
+            <div class="mb-12">
+                <div class="flex items-center mb-4">
+                    <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                        <span class="font-bold">6</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">三清山全天游览</h3>
+                </div>
+                <div class="ml-16 bg-white rounded-xl shadow-md p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-clock-o mr-2"></i>时间安排
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">上午:</span> 南部外双溪索道上山（往返125元） → 南清园景区（东方女神、巨蟒出山） → 西海岸景区
+                                </li>
+                                <li><span class="font-medium">下午:</span> 西海岸景区 → 阳光海岸景区 → 玉京峰（最高峰） → 金沙索道下山</li>
+                                <li><span class="font-medium">晚上:</span> 可选择在山下住宿，或直接返程</li>
+                            </ul>
+                            <h4 class="text-lg font-semibold mb-2 text-primary mt-4">
+                                <i class="fa fa-ticket mr-2"></i>门票信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">三清山门票:</span> 120元/人</li>
+                                <li><span class="font-medium">索道:</span> 往返125元/人</li>
+                            </ul>
+                            <h4 class="text-lg font-semibold mb-2 text-primary mt-4">
+                                <i class="fa fa-lightbulb-o mr-2"></i>性价比建议
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>选择经典路线，确保游览核心景点</li>
+                                <li>购买索道往返票，节省费用</li>
+                                <li>合理安排时间，避免重复路线</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-map-pin mr-2"></i>景点信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">南清园景区:</span> 东方女神、巨蟒出山等标志性景点</li>
+                                <li><span class="font-medium">西海岸景区:</span> 高空栈道，云海景观</li>
+                                <li><span class="font-medium">阳光海岸景区:</span> 视野开阔，日出最佳地点</li>
+                                <li><span class="font-medium">玉京峰:</span> 三清山最高峰</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-info-circle mr-2"></i>注意事项
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>山上天气多变，建议携带雨具和保暖衣物</li>
+                                <li>全程约10公里，耗时5-6小时</li>
+                                <li>建议穿舒适的登山鞋</li>
+                                <li>可根据体力情况选择乘坐缆车</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 7 (Optional) -->
+            <div class="mb-12">
+                <div class="flex items-center mb-4">
+                    <div class="bg-primary text-white rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                        <span class="font-bold">7</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">返程（可选）</h3>
+                </div>
+                <div class="ml-16 bg-white rounded-xl shadow-md p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-clock-o mr-2"></i>时间安排
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li><span class="font-medium">上午:</span> 从三清山出发返程</li>
+                                <li><span class="font-medium">中午:</span> 途中休息，享用午餐</li>
+                                <li><span class="font-medium">下午:</span> 抵达出发地</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-map-pin mr-2"></i>行程信息
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>根据出发地不同，行程时间会有所差异</li>
+                                <li>建议提前规划返程路线，避开高峰期</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-2 text-primary">
+                                <i class="fa fa-info-circle mr-2"></i>注意事项
+                            </h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>注意行车安全，长途驾驶建议适当休息</li>
+                                <li>检查车辆状况，确保安全返程</li>
+                                <li>整理旅行照片和纪念品，分享美好回忆</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 徒步计划 -->
+    <section id="hiking" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">
+                <i class="fa fa-hiking mr-2"></i>徒步计划
+            </h2>
+
+            <!-- 黄山徒步路线 -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">黄山徒步路线</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- 路线1 -->
+                    <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden">
+                        <div class="h-48 bg-cover bg-center"
+                            style="background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Huangshan%20Mountain%20hiking%20trail%20with%20stone%20steps%20and%20beautiful%20scenery%2C%20Chinese%20mountain%20landscape&image_size=landscape_16_9')">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">路线1: 北门松谷庵 → 北门（缆车上下）</h4>
+                            <div class="flex items-center text-sm text-gray-500 mb-4">
+                                <div class="mr-4">
+                                    <i class="fa fa-signal mr-1"></i>
+                                    <span>难度: 中等</span>
+                                </div>
+                                <div class="mr-4">
+                                    <i class="fa fa-clock-o mr-1"></i>
+                                    <span>时间: 5-6小时</span>
+                                </div>
+                                <div>
+                                    <i class="fa fa-road mr-1"></i>
+                                    <span>距离: 约8公里</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4">从北门松谷庵乘坐太平索道上山 → 丹霞站 → 西海大峡谷 → 排云亭 → 北海景区（梦笔生花、猴子观海） → 光明顶 →
+                                丹霞站 → 太平索道下山 → 北门。</p>
+                            <h5 class="font-semibold mb-2 text-gray-700">注意事项:</h5>
+                            <ul class="text-gray-600 space-y-1 text-sm">
+                                <li>• 太平索道运营时间: 7:00-17:00（具体以景区公告为准）</li>
+                                <li>• 建议早上早点出发，避开缆车高峰期</li>
+                                <li>• 西海大峡谷部分路段较陡峭，需小心行走</li>
+                                <li>• 建议携带足够的水和干粮</li>
+                                <li>• 此路线适合把车停在北门的游客</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 路线2 -->
+                    <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden">
+                        <div class="h-48 bg-cover bg-center"
+                            style="background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Huangshan%20Mountain%20trail%20with%20pavilions%20and%20peaks%2C%20hiking%20path%20in%20Chinese%20mountain%2C%20scenic%20view&image_size=landscape_16_9')">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">路线2: 北门松谷庵 → 北门（徒步上山，缆车下山）</h4>
+                            <div class="flex items-center text-sm text-gray-500 mb-4">
+                                <div class="mr-4">
+                                    <i class="fa fa-signal mr-1"></i>
+                                    <span>难度: 中等偏上</span>
+                                </div>
+                                <div class="mr-4">
+                                    <i class="fa fa-clock-o mr-1"></i>
+                                    <span>时间: 6-7小时</span>
+                                </div>
+                                <div>
+                                    <i class="fa fa-road mr-1"></i>
+                                    <span>距离: 约12公里</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4">从北门松谷庵徒步登山 → 头道亭 → 二道亭 → 飞来钟 → 三道亭 → 清凉台 → 北海景区 → 光明顶 → 西海大峡谷
+                                → 丹霞站 → 太平索道下山 → 北门。</p>
+                            <h5 class="font-semibold mb-2 text-gray-700">注意事项:</h5>
+                            <ul class="text-gray-600 space-y-1 text-sm">
+                                <li>• 太平索道运营时间: 7:00-17:00（具体以景区公告为准）</li>
+                                <li>• 徒步登山需要良好的体力，建议早点出发</li>
+                                <li>• 沿途有头道亭、二道亭、飞来钟、三道亭等景点</li>
+                                <li>• 建议穿舒适的登山鞋</li>
+                                <li>• 此路线适合把车停在北门且体力较好的游客</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 三清山徒步路线 -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-primary">三清山徒步路线</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- 路线1 -->
+                    <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden">
+                        <div class="h-48 bg-cover bg-center"
+                            style="background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Sanqing%20Mountain%20hiking%20trail%20with%20unique%20rock%20formations%2C%20Chinese%20mountain%20landscape%2C%20scenic%20view&image_size=landscape_16_9')">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">路线1: 南部外双溪 → 东部金沙</h4>
+                            <div class="flex items-center text-sm text-gray-500 mb-4">
+                                <div class="mr-4">
+                                    <i class="fa fa-signal mr-1"></i>
+                                    <span>难度: 中等</span>
+                                </div>
+                                <div class="mr-4">
+                                    <i class="fa fa-clock-o mr-1"></i>
+                                    <span>时间: 5-6小时</span>
+                                </div>
+                                <div>
+                                    <i class="fa fa-road mr-1"></i>
+                                    <span>距离: 约10公里</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4">从南部外双溪索道上山，经南清园景区、西海岸景区、阳光海岸景区、玉京峰，最后从东部金沙索道下山。</p>
+                            <h5 class="font-semibold mb-2 text-gray-700">注意事项:</h5>
+                            <ul class="text-gray-600 space-y-1 text-sm">
+                                <li>• 西海岸和阳光海岸有较长的栈道，视野开阔</li>
+                                <li>• 玉京峰为三清山最高峰，需要额外爬升</li>
+                                <li>• 建议穿舒适的登山鞋</li>
+                                <li>• 山上天气多变，建议携带雨具</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 路线2 -->
+                    <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden">
+                        <div class="h-48 bg-cover bg-center"
+                            style="background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Sanqing%20Mountain%20trail%20with%20clouds%20and%20peaks%2C%20hiking%20path%20in%20Chinese%20mountain%2C%20beautiful%20landscape&image_size=landscape_16_9')">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold mb-2">路线2: 东部金沙 → 南部外双溪</h4>
+                            <div class="flex items-center text-sm text-gray-500 mb-4">
+                                <div class="mr-4">
+                                    <i class="fa fa-signal mr-1"></i>
+                                    <span>难度: 中等</span>
+                                </div>
+                                <div class="mr-4">
+                                    <i class="fa fa-clock-o mr-1"></i>
+                                    <span>时间: 5-6小时</span>
+                                </div>
+                                <div>
+                                    <i class="fa fa-road mr-1"></i>
+                                    <span>距离: 约10公里</span>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4">从东部金沙索道上山，经阳光海岸景区、南清园景区、西海岸景区，最后从南部外双溪索道下山。</p>
+                            <h5 class="font-semibold mb-2 text-gray-700">注意事项:</h5>
+                            <ul class="text-gray-600 space-y-1 text-sm">
+                                <li>• 东部索道直达三清山最精华的景点</li>
+                                <li>• 南清园景区有东方女神、巨蟒出山等标志性景点</li>
+                                <li>• 建议穿舒适的登山鞋</li>
+                                <li>• 可根据体力情况选择乘坐缆车</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 旅游地图 -->
+    <section id="map" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">
+                <i class="fa fa-map-o mr-2"></i>旅游地图
+            </h2>
+            <div class="bg-white rounded-xl shadow-md p-6">
+                <div class="mb-4">
+                    <h3 class="text-xl font-bold mb-2 text-primary">自驾路线地图</h3>
+                    <p class="text-gray-600">无锡 → 黄山 → 景德镇 → 望仙谷 → 三清山</p>
+                </div>
+                <div id="amap-container" class="w-full h-[600px] rounded-lg overflow-hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 实用信息 -->
+    <section id="info" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">
+                <i class="fa fa-info-circle mr-2"></i>实用信息
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 交通信息 -->
+                <div class="bg-gray-50 rounded-xl shadow-md p-6">
+                    <h3 class="text-xl font-bold mb-4 text-primary">
+                        <i class="fa fa-car mr-2"></i>交通信息
+                    </h3>
+                    <ul class="text-gray-600 space-y-3">
+                        <li>
+                            <span class="font-semibold">无锡 → 黄山:</span>
+                            <p>约410公里，沿沪宁高速、沪渝高速、京台高速，车程约5小时</p>
+                        </li>
+                        <li>
+                            <span class="font-semibold">黄山 → 景德镇:</span>
+                            <p>约200公里，沿杭瑞高速，车程约3小时</p>
+                        </li>
+                        <li>
+                            <span class="font-semibold">景德镇 → 望仙谷:</span>
+                            <p>约150公里，沿德上高速，车程约2.5小时</p>
+                        </li>
+                        <li>
+                            <span class="font-semibold">望仙谷 → 三清山:</span>
+                            <p>约80公里，沿德上高速，车程约1.5小时</p>
+                        </li>
+                        <li>
+                            <span class="font-semibold">景区交通:</span>
+                            <p>各景区内有环保交通车，连接主要景点</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 食宿信息 -->
+                <div class="bg-gray-50 rounded-xl shadow-md p-6">
+                    <h3 class="text-xl font-bold mb-4 text-primary">
+                        <i class="fa fa-bed mr-2"></i>食宿信息
+                    </h3>
+                    <ul class="text-gray-600 space-y-3">
+                        <li>
+                            <span class="font-semibold">黄山地区:</span>
+                            <p>山下有各种档次酒店，山上有白云宾馆、光明顶山庄等</p>
+                        </li>
+                        <li>
+                            <span class="font-semibold">景德镇地区:</span>
+                            <p>市区有各种档次酒店，建议选择陶瓷文化主题酒店</p>
+                        </li>
+                        <li>
+                            <span class="font-semibold">三清山地区:</span>
+                            <p>山下有各种档次酒店，山上有三清山宾馆等</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 紧急电话 -->
+                <div class="bg-gray-50 rounded-xl shadow-md p-6">
+                    <h3 class="text-xl font-bold mb-4 text-primary">
+                        <i class="fa fa-phone mr-2"></i>紧急电话
+                    </h3>
+                    <ul class="text-gray-600 space-y-3">
+                        <li>
+                            <span class="font-semibold">黄山风景区:</span>
+                            <p>0559-5580111</p>
+                        </li>
+                        <li>
+                            <span class="font-semibold">景德镇旅游咨询:</span>
+                            <p>0798-8585666</p>
+                        </li>
+                        <li>
+                            <span class="font-semibold">望仙谷景区:</span>
+                            <p>0793-8618188</p>
+                        </li>
+                        <li>
+                            <span class="font-semibold">三清山风景区:</span>
+                            <p>0793-2407066</p>
+                        </li>
+                        <li>
+                            <span class="font-semibold">紧急救援:</span>
+                            <p>120</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 开支明细 -->
+            <div class="mt-12">
+                <h3 class="text-2xl font-bold mb-6 text-center text-primary">
+                    <i class="fa fa-calculator mr-2"></i>开支明细
+                </h3>
+                <div class="bg-gray-50 rounded-xl shadow-md p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-lg font-semibold mb-4 text-gray-700">门票费用</h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>
+                                    <span class="font-medium">黄山门票:</span>
+                                    <span class="float-right">190元/人</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium">黄山索道:</span>
+                                    <span class="float-right">太平索道单程65元，玉屏索道单程75元</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium">景德镇古窑民俗博览区:</span>
+                                    <span class="float-right">95元/人</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium">望仙谷门票:</span>
+                                    <span class="float-right">120元/人</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium">三清山门票:</span>
+                                    <span class="float-right">120元/人</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium">三清山索道:</span>
+                                    <span class="float-right">往返125元/人</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-4 text-gray-700">其他费用</h4>
+                            <ul class="text-gray-600 space-y-2">
+                                <li>
+                                    <span class="font-medium">油费:</span>
+                                    <span class="float-right">约800元/车</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium">过路费:</span>
+                                    <span class="float-right">约400元/车</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium">住宿费:</span>
+                                    <span class="float-right">约150-300元/晚/人</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium">餐饮费:</span>
+                                    <span class="float-right">约100-150元/天/人</span>
+                                </li>
+                                <li>
+                                    <span class="font-medium">停车费:</span>
+                                    <span class="float-right">约20-40元/天</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-6 border-t border-gray-200">
+                        <h4 class="text-lg font-semibold mb-4 text-gray-700">总费用估算</h4>
+                        <p class="text-gray-600 mb-2">2人6天5晚行程总费用: <span
+                                class="font-bold text-primary">约4000-6000元</span></p>
+                        <p class="text-gray-600">注: 费用仅供参考，实际花费可能因季节、消费水平等因素有所差异。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部 -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">关于本攻略</h3>
+                    <p class="text-gray-300">本攻略由旅行专家精心打造，为您提供黄山、景德镇、三清山的详细徒步行程规划。</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">联系方式</h3>
+                    <p class="text-gray-300">如有问题或建议，欢迎联系我们。</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">版权信息</h3>
+                    <p class="text-gray-300">© 2026 我的旅行指南. 保留所有权利。</p>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700 text-center">
+                <p class="text-gray-400">本攻略仅供参考，出行前请关注当地天气和交通状况。</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 高德地图 API -->
+    <script>
+        // 初始化地图
+        var map = new AMap.Map('amap-container', {
+            zoom: 8,
+            center: [118.17, 30.18], // 黄山北门
+            resizeEnable: true
+        });
+
+        // 添加地图控件
+        map.addControl(new AMap.NavigationControl({
+            position: 'RB'
+        }));
+
+        // 定义路线点
+        var locations = [
+            { name: '无锡', position: [120.31, 31.55], description: '行程起点，江苏省无锡市' },
+            { name: '黄山北门', position: [118.17, 30.18], description: '黄山风景区北门入口' },
+            { name: '景德镇', position: [117.22, 29.29], description: '千年瓷都，中国陶瓷文化发源地' },
+            { name: '望仙谷', position: [117.92, 28.98], description: '仙侠主题景区，日游峡谷，夜宿仙居' },
+            { name: '三清山', position: [118.04, 28.82], description: '世界自然遗产，花岗岩峰林地貌' }
+        ];
+
+        // 添加标记
+        for (var i = 0; i < locations.length; i++) {
+            var marker = new AMap.Marker({
+                position: locations[i].position,
+                title: locations[i].name,
+                map: map
+            });
+
+            // 添加信息窗口
+            var infoWindow = new AMap.InfoWindow({
+                content: '<div style="padding: 10px;"><h3>' + locations[i].name + '</h3><p>' + locations[i].description + '</p></div>',
+                offset: new AMap.Pixel(0, -30)
+            });
+
+            marker.on('click', function (e) {
+                infoWindow.open(map, e.target.getPosition());
+            });
+        }
+
+        // 绘制路线
+        var path = [
+            [120.31, 31.55], // 无锡
+            [118.17, 30.18], // 黄山北门
+            [117.22, 29.29], // 景德镇
+            [117.92, 28.98], // 望仙谷
+            [118.04, 28.82]  // 三清山
+        ];
+
+        // 创建路线
+        var polyline = new AMap.Polyline({
+            path: path,
+            strokeColor: '#3b82f6',
+            strokeWeight: 5,
+            strokeOpacity: 0.8,
+            map: map
+        });
+
+        // 调整地图视野以显示所有标记
+        map.setFitView();
+    </script>
+</body>
+
+</html>
